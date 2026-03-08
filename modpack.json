@@ -1,0 +1,38 @@
+{
+  "manifestVersion": 2,
+  "name": "CubedTwinbox",
+  "version": "1.0.0",
+  "author": "7\u00B3",
+  "description": "",
+  "createdDate": "2026-02-13T20:58:56.1423441+01:00",
+  "modifiedDate": "2026-03-05T22:52:20.6284504+01:00",
+  "loadOrder": 60,
+  "dependencies": [],
+  "code": {
+    "sources": [
+      "src/CubedTwinbox.cs"
+    ],
+    "references": [
+      "MelonLoader",
+      "0Harmony",
+      "Assembly-CSharp",
+      "Il2CppInterop.Runtime",
+      "Il2Cppmscorlib",
+      "UnityEngine.CoreModule",
+      "Menace.ModpackLoader"
+    ],
+    "prebuiltDlls": [],
+    "hasAnySources": true,
+    "hasAnyPrebuilt": false,
+    "hasAnyCode": true
+  },
+  "patches": {},
+  "bundles": [],
+  "assets": {},
+  "securityStatus": "SourceVerified",
+  "repositoryType": "None",
+  "hasCode": true,
+  "hasPatches": false,
+  "hasBundles": false,
+  "hasAssets": false
+}

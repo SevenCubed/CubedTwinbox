@@ -1,0 +1,59 @@
+{
+  "army.cubed_mercenary_list_green": {
+    "PossibleUnits": [
+      {
+        "Template": "enemy.cubed_mercenary_green_warlords",
+        "Weight": 40,
+        "WeightMultAfterPick": 0
+      },
+      {
+        "Template": "enemy.cubed_mercenary_green_tankhunters",
+        "Weight": 30,
+        "WeightMultAfterPick": 4
+      },
+      {
+        "Template": "enemy.cubed_mercenary_green_jackals",
+        "Weight": 50,
+        "WeightMultAfterPick": 6
+      }
+    ]
+  },
+  "army.cubed_mercenary_list_mirage": {
+    "PossibleUnits": [
+      {
+        "Template": "enemy.cubed_mercenary_mirage_chasseurs",
+        "Weight": 30,
+        "WeightMultAfterPick": 0
+      },
+      {
+        "Template": "enemy.cubed_mercenary_mirage_grenadiers",
+        "Weight": 50,
+        "WeightMultAfterPick": 0
+      },
+      {
+        "Template": "enemy.cubed_mercenary_mirage_spectres",
+        "Weight": 0,
+        "WeightMultAfterPick": 0
+      }
+    ]
+  },
+  "army.cubed_mercenary_list_antiqua": {
+    "PossibleUnits": [
+      {
+        "Template": "enemy.cubed_mercenary_antiqua_honorguard",
+        "Weight": 30,
+        "WeightMultAfterPick": 0
+      },
+      {
+        "Template": "enemy.cubed_mercenary_antiqua_lanceteam",
+        "Weight": 33,
+        "WeightMultAfterPick": 0
+      },
+      {
+        "Template": "enemy.cubed_mercenary_antiqua_legionaries",
+        "Weight": 33,
+        "WeightMultAfterPick": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "enemy.cubed_mercenary_green_warlords": "enemy.rogue_army_storm_troopers",
+  "enemy.cubed_mercenary_green_tankhunters": "enemy.rogue_army_autocannon_weapon_team",
+  "enemy.cubed_mercenary_green_jackals": "enemy.pirate_scavengers",
+  "enemy.cubed_mercenary_mirage_grenadiers": "enemy.rogue_army_infantry_with_battle_rifles",
+  "enemy.cubed_mercenary_mirage_chasseurs": "enemy.rogue_army_infantry_with_battle_rifles",
+  "enemy.cubed_mercenary_mirage_spectres": "enemy.rogue_army_storm_troopers",
+  "enemy.cubed_mercenary_antiqua_legionaries": "enemy.rogue_army_infantry",
+  "enemy.cubed_mercenary_antiqua_honorguard": "enemy.rogue_army_storm_troopers",
+  "enemy.cubed_mercenary_antiqua_lanceteam": "enemy.rogue_army_autocannon_weapon_team",
+  "enemy.cubed_mercenary_walker_rainmaker": "enemy.vehicle_rogue_army_mercenary_medium_walker",
+  "enemy.testing": "enemy.rogue_army_sniper_team_jaeger"
+}

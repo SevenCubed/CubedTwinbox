@@ -1,0 +1,559 @@
+{
+  "enemy.cubed_mercenary_mirage_grenadiers": {
+    "Skills": [
+      "perk.quick_hands",
+      "perk.long_bomb",
+      "perk.athletic"
+    ],
+    "AIRole.Stun": 3,
+    "AIRole.InflictDamage": 2,
+    "Title": "Grenadiers",
+    "Properties.Detection": 1,
+    "Properties.CriticalChance": 10,
+    "Description": "Mirage Souriant troops equipped with an assortment of debilitating grenades."
+  },
+  "enemy.cubed_mercenary_mirage_chasseurs": {
+    "Skills": [
+      "perk.athletic",
+      "perk.minimize_silhouette",
+      "perk.assassin"
+    ],
+    "Title": "Chasseurs",
+    "Properties.Detection": 1,
+    "Properties.CriticalChance": 10,
+    "Description": "Mirage Souriant's rank and file skirmishing troops, equipped with precise battle rifles and toxin-coated ammunition (toxins pending)."
+  },
+  "enemy.cubed_mercenary_mirage_spectres": {
+    "Skills": [
+      "perk.athletic",
+      "perk.covert_ops",
+      "perk.ambush",
+      "perk.assassin"
+    ],
+    "Title": "Equipe Spectre",
+    "Properties.CriticalChance": 10,
+    "ChanceForFemaleElements": 45,
+    "Description": "Equipe Spectre is Mirage Souriant's scalpel, ruthlessly efficient special forces that specialize in silently taking out isolated targets."
+  },
+  "enemy.cubed_mercenary_antiqua_honorguard": {
+    "Skills": [
+      "perk.disdain",
+      "perk.fortify",
+      "perk.jump_the_grenade",
+      "perk.solid_grouping"
+    ],
+    "Title": "Honor Guard",
+    "Properties.Discipline": 95,
+    "Description": "Antiqua Security's heavily armored Honor Guard. TODO."
+  },
+  "enemy.cubed_mercenary_antiqua_legionaries": {
+    "Skills": [
+      "perk.disdain",
+      "perk.fortify",
+      "perk.solid_grouping"
+    ],
+    "Title": "Legionaries",
+    "Properties.Discipline": 80,
+    "Description": "Antiqua Security's infantry troops prefer to fight protracted, entrenched battles.. Equipped with laser rifles and heavy armor. "
+  },
+  "enemy.cubed_mercenary_antiqua_lanceteam": {
+    "Skills": [
+      "perk.fortify",
+      "perk.disdain",
+      "perk.solid_grouping"
+    ],
+    "Title": "Lance Team",
+    "Properties.Discipline": 80,
+    "Description": "Antiqua Security weapon team operating an laser lance. Dangerous for all types of units, from heavy infantry to light vehicles, particularly if they're allowed to entrench."
+  },
+  "enemy.cubed_mercenary_green_tankhunters": {
+    "Skills": [
+      "perk.tankbuster",
+      "perk.buff",
+      "perk.payback"
+    ],
+    "Title": "Tankhunters",
+    "Properties.HitpointsPerElement": 12,
+    "Description": "Green Company's anti-hardware specialists, carrying an AT-RGL. Boastful and brutish, they often decorate their heavy armor with trophy scraps of the hardware they destroy.",
+    "Loot": []
+  },
+  "enemy.cubed_mercenary_green_warlords": {
+    "Skills": [
+      "perk.buff",
+      "perk.payback",
+      "perk.fearsome"
+    ],
+    "Title": "Warlords",
+    "Properties.HitpointsPerElement": 12,
+    "Scale.x": 1.15,
+    "Scale.y": 1.25,
+    "Description": "The Green Company's most elite troops, equipped with the heaviest armor at the company's disposal. They have a well-earned reputation for savagery and brutal aggression.",
+    "Items": {
+      "$update": {
+        "0": {
+          "IconEquipment": "weapon_37_912x318",
+          "IconEquipmentDisabled": "weapon_37_inactive_912x318",
+          "IconSkillBar": "weapon_37_465x111",
+          "IconSkillBarDisabled": "weapon_37_inactive_465x111",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 0,
+          "ItemType": 1,
+          "ExclusiveCategory": 0,
+          "Model": "local_forces_basic_rifle",
+          "VisualAlterationSlot": 2,
+          "ModelSecondary": "generic_heavy_t1_armor_backpack",
+          "VisualAlterationSlotSecondary": 4,
+          "AttachLightAtNight": 1,
+          "Icon": "weapon_37_144x144",
+          "Rarity": 35,
+          "MinCampaignProgress": 10,
+          "TradeValue": 150,
+          "BlackMarketMaxQuantity": 0,
+          "m_GameDesignComment": "",
+          "m_LocaState": 2,
+          "m_ID": "weapon.laser_rifle",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 0,
+          "name": "weapon.laser_rifle"
+        },
+        "1": {
+          "IconEquipment": "accessory_07_186x186",
+          "IconEquipmentDisabled": "accessory_07_inactive_186x186",
+          "IconSkillBar": "accessory_07_138x111",
+          "IconSkillBarDisabled": "accessory_07_inactive_138x111",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 3,
+          "ItemType": 3,
+          "ExclusiveCategory": 0,
+          "Model": "",
+          "VisualAlterationSlot": 0,
+          "ModelSecondary": "",
+          "VisualAlterationSlotSecondary": 0,
+          "AttachLightAtNight": 0,
+          "Icon": "accessory_07_186x186",
+          "Rarity": 20,
+          "MinCampaignProgress": 0,
+          "TradeValue": 40,
+          "BlackMarketMaxQuantity": 1,
+          "m_GameDesignComment": "",
+          "m_LocaState": 2,
+          "m_ID": "accessory.anti_tank_grenade_tier2",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 0,
+          "name": "accessory.anti_tank_grenade_tier2"
+        },
+        "2": {
+          "IconEquipment": "accessory_03_186x186",
+          "IconEquipmentDisabled": "accessory_03_inactive_186x186",
+          "IconSkillBar": "accessory_03_138x111",
+          "IconSkillBarDisabled": "accessory_03_inactive_138x111",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 3,
+          "ItemType": 3,
+          "ExclusiveCategory": 0,
+          "Model": "",
+          "VisualAlterationSlot": 0,
+          "ModelSecondary": "",
+          "VisualAlterationSlotSecondary": 0,
+          "AttachLightAtNight": 0,
+          "Icon": "accessory_03_186x186",
+          "Rarity": 10,
+          "MinCampaignProgress": 0,
+          "TradeValue": 25,
+          "BlackMarketMaxQuantity": 0,
+          "m_GameDesignComment": "AI only",
+          "m_LocaState": 1,
+          "m_ID": "accessory.smoke_grenade_limited",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 0,
+          "name": "accessory.smoke_grenade_limited"
+        },
+        "3": {
+          "IconEquipment": "armor_17_912x318",
+          "IconEquipmentDisabled": "armor_17_inactive_912x318",
+          "IconSkillBar": "armor_class_3_00_261x117",
+          "IconSkillBarDisabled": "",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 2,
+          "ItemType": 2,
+          "ExclusiveCategory": 0,
+          "Model": "local_forces_regular_soldier",
+          "VisualAlterationSlot": 0,
+          "ModelSecondary": "local_forces_stormtrooper_backpack",
+          "VisualAlterationSlotSecondary": 4,
+          "AttachLightAtNight": 0,
+          "Icon": "armor_17_144x144",
+          "Rarity": 20,
+          "MinCampaignProgress": 0,
+          "TradeValue": 35,
+          "BlackMarketMaxQuantity": 0,
+          "m_GameDesignComment": "",
+          "m_LocaState": 2,
+          "m_ID": "armor.rogue_army_storm_trooper_class_3",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 0,
+          "name": "armor.rogue_army_storm_trooper_class_3"
+        }
+      }
+    },
+    "Loot": {
+      "$update": {
+        "0": {
+          "Item": "armor.player_class_3_sapp",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        },
+        "1": {
+          "Item": "weapon.laser_rifle",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        },
+        "2": {
+          "Item": "accessory.anti_tank_grenade_tier2",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        },
+        "3": {
+          "Item": "accessory.smoke_grenade",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        }
+      }
+    }
+  },
+  "enemy.cubed_mercenary_green_jackals": {
+    "Skills": [
+      "perk.buff",
+      "perk.payback",
+      "perk.if_it_bleeds"
+    ],
+    "Title": "Jackals",
+    "Properties.HitpointsPerElement": 12,
+    "ElementsMax": 9,
+    "ElementsMin": 7,
+    "Description": "Green Company recruits yet to earn their armor. Given little more than a basic rifle, some rags, and whatever combat stimulants they can carry."
+  },
+  "enemy.vehicle_rogue_army_mercenary_medium_walker": {
+    "Items": {
+      "$update": {
+        "0": {
+          "IconEquipment": "rocket_organ_912x318",
+          "IconEquipmentDisabled": "rocket_organ_inactive_912x318",
+          "IconSkillBar": "rocket_organ_465x111",
+          "IconSkillBarDisabled": "rocket_organ_inactive_465x111",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 9,
+          "ItemType": 1,
+          "ExclusiveCategory": 0,
+          "Model": "",
+          "VisualAlterationSlot": -1,
+          "ModelSecondary": "",
+          "VisualAlterationSlotSecondary": -1,
+          "AttachLightAtNight": 0,
+          "Icon": "rocket_organ_144x144",
+          "Rarity": 35,
+          "MinCampaignProgress": 0,
+          "TradeValue": 45,
+          "BlackMarketMaxQuantity": 0,
+          "m_GameDesignComment": "",
+          "m_LocaState": 2,
+          "m_ID": "mod_weapon.medium.swarm_airburst_launcher",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 0,
+          "name": "mod_weapon.medium.swarm_airburst_launcher"
+        },
+        "1": {
+          "IconEquipment": "laserlance_912x318",
+          "IconEquipmentDisabled": "laserlance_inactive_912x318",
+          "IconSkillBar": "laserlance_465x111",
+          "IconSkillBarDisabled": "laserlance_inactive_465x111",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 9,
+          "ItemType": 1,
+          "ExclusiveCategory": 0,
+          "Model": "",
+          "VisualAlterationSlot": -1,
+          "ModelSecondary": "",
+          "VisualAlterationSlotSecondary": -1,
+          "AttachLightAtNight": 0,
+          "Icon": "laserlance_144x144",
+          "Rarity": 40,
+          "MinCampaignProgress": 0,
+          "TradeValue": 35,
+          "BlackMarketMaxQuantity": 0,
+          "m_GameDesignComment": "Mod",
+          "m_LocaState": 2,
+          "m_ID": "mod_weapon.medium.laser_lance",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 0,
+          "name": "mod_weapon.medium.laser_lance"
+        }
+      }
+    },
+    "Loot": {
+      "$update": {
+        "0": {
+          "Item": "vehicle.chassis_walker_medium",
+          "Count": 1,
+          "OverrideDefaultDropChance": 1,
+          "DropChance": 10
+        },
+        "1": {
+          "Item": "mod_weapon.medium.swarm_airburst_launcher",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 10
+        },
+        "2": {
+          "Item": "mod_weapon.medium.laser_lance",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        }
+      }
+    }
+  },
+  "enemy.rogue_army_sniper_team_jaeger": {
+    "Items": {
+      "$update": {
+        "0": {
+          "IconEquipment": "armor_09_912x318",
+          "IconEquipmentDisabled": "armor_09_inactive_912x318",
+          "IconSkillBar": "",
+          "IconSkillBarDisabled": "",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 2,
+          "ItemType": 2,
+          "ExclusiveCategory": 0,
+          "Model": "pirates_unit_sniper",
+          "VisualAlterationSlot": 0,
+          "ModelSecondary": "",
+          "VisualAlterationSlotSecondary": 0,
+          "AttachLightAtNight": 0,
+          "Icon": "armor_09_144x144",
+          "Rarity": 15,
+          "MinCampaignProgress": 0,
+          "TradeValue": 15,
+          "BlackMarketMaxQuantity": 0,
+          "m_GameDesignComment": "",
+          "m_LocaState": 2,
+          "m_ID": "armor.rogue_army_jaeger_fatigues",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 0,
+          "name": "armor.rogue_army_jaeger_fatigues"
+        },
+        "1": {
+          "IconEquipment": "weapon_05_tier1_912x318",
+          "IconEquipmentDisabled": "weapon_05_tier1_inactive_912x318",
+          "IconSkillBar": "weapon_05_tier1_465x111",
+          "IconSkillBarDisabled": "weapon_05_tier1_inactive_465x111",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 0,
+          "ItemType": 1,
+          "ExclusiveCategory": 0,
+          "Model": "battle_rifle_t1",
+          "VisualAlterationSlot": 2,
+          "ModelSecondary": "",
+          "VisualAlterationSlotSecondary": 0,
+          "AttachLightAtNight": 1,
+          "Icon": "weapon_05_tier1_144x144",
+          "Rarity": 10,
+          "MinCampaignProgress": 0,
+          "TradeValue": 15,
+          "BlackMarketMaxQuantity": 2,
+          "m_GameDesignComment": "",
+          "m_LocaState": 2,
+          "m_ID": "weapon.generic_battle_rifle_tier1_crowbar",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 1,
+          "name": "weapon.generic_battle_rifle_tier1_crowbar"
+        },
+        "2": {
+          "IconEquipment": "accessory_12_186x186",
+          "IconEquipmentDisabled": "accessory_12_inactive_186x186",
+          "IconSkillBar": "accessory_12_138x111",
+          "IconSkillBarDisabled": "accessory_12_inactive_138x111",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 3,
+          "ItemType": 3,
+          "ExclusiveCategory": 0,
+          "Model": "",
+          "VisualAlterationSlot": 0,
+          "ModelSecondary": "",
+          "VisualAlterationSlotSecondary": 0,
+          "AttachLightAtNight": 0,
+          "Icon": "accessory_12_186x186",
+          "Rarity": 20,
+          "MinCampaignProgress": 0,
+          "TradeValue": 25,
+          "BlackMarketMaxQuantity": 1,
+          "m_GameDesignComment": "",
+          "m_LocaState": 2,
+          "m_ID": "accessory.flashbang",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 1,
+          "name": "accessory.flashbang"
+        },
+        "3": {
+          "IconEquipment": "weapon_33_912x318",
+          "IconEquipmentDisabled": "weapon_33_inactive_912x318",
+          "IconSkillBar": "weapon_33_465x111",
+          "IconSkillBarDisabled": "weapon_33_inactive_465x111",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 1,
+          "ItemType": 1,
+          "ExclusiveCategory": 0,
+          "Model": "battle_rifle_t1",
+          "VisualAlterationSlot": 3,
+          "ModelSecondary": "",
+          "VisualAlterationSlotSecondary": 0,
+          "AttachLightAtNight": 1,
+          "Icon": "weapon_33_144x144",
+          "Rarity": 20,
+          "MinCampaignProgress": 0,
+          "TradeValue": 40,
+          "BlackMarketMaxQuantity": 1,
+          "m_GameDesignComment": "DMR Tier 1",
+          "m_LocaState": 2,
+          "m_ID": "specialweapon.generic_designated_marksman_rifle_tier1",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 1,
+          "name": "specialweapon.generic_designated_marksman_rifle_tier1"
+        },
+        "4": {
+          "IconEquipment": "accessory_17_186x186",
+          "IconEquipmentDisabled": "accessory_17_inactive_186x186",
+          "IconSkillBar": "accessory_17_138x111",
+          "IconSkillBarDisabled": "accessory_17_inactive_138x111",
+          "IconSkillBarAlternative": "",
+          "IconSkillBarAlternativeDisabled": "",
+          "SlotType": 3,
+          "ItemType": 3,
+          "ExclusiveCategory": 0,
+          "Model": "",
+          "VisualAlterationSlot": 0,
+          "ModelSecondary": "",
+          "VisualAlterationSlotSecondary": 0,
+          "AttachLightAtNight": 0,
+          "Icon": "accessory_17_186x186",
+          "Rarity": 35,
+          "MinCampaignProgress": 0,
+          "TradeValue": 45,
+          "BlackMarketMaxQuantity": 1,
+          "m_GameDesignComment": "",
+          "m_LocaState": 2,
+          "m_ID": "accessory.target_designator",
+          "m_IsGarbage": 0,
+          "m_IsInitialized": 1,
+          "name": "accessory.target_designator"
+        }
+      }
+    },
+    "Loot": {
+      "$update": {
+        "0": {
+          "Item": "armor.player_jaeger_fatigues",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        },
+        "1": {
+          "Item": "accessory.flashbang",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        },
+        "2": {
+          "Item": "specialweapon.generic_designated_marksman_rifle_tier1",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        },
+        "3": {
+          "Item": "accessory.target_designator",
+          "Count": 1,
+          "OverrideDefaultDropChance": 1,
+          "DropChance": 10
+        }
+      }
+    }
+  },
+  "enemy.testing": {
+    "Items": [
+      "armor.pirate_boarding_commando_armor_jetsuit",
+      "weapon.pirate_corridor_sweeper",
+      "accessory.nano_thermite_grenade",
+      "accessory.smoke_grenade"
+    ],
+    "Loot": {
+      "$update": {
+        "0": {
+          "Item": "armor.player_jaeger_fatigues",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        },
+        "1": {
+          "Item": "accessory.flashbang",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        },
+        "2": {
+          "Item": "specialweapon.generic_designated_marksman_rifle_tier1",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        },
+        "3": {
+          "Item": "accessory.target_designator",
+          "Count": 1,
+          "OverrideDefaultDropChance": 1,
+          "DropChance": 10
+        }
+      }
+    }
+  },
+  "enemy.cubed_mercenary_walker_rainmaker": {
+   "Items": [
+      "mod_weapon.medium.rocket_organ",
+      "mod_weapon.medium.rocket_organ"
+    ],
+    "Loot": {
+      "$update": {
+        "0": {
+          "Item": "vehicle.chassis_walker_medium",
+          "Count": 1,
+          "OverrideDefaultDropChance": 1,
+          "DropChance": 10
+        },
+        "1": {
+          "Item": "mod_weapon.medium.swarm_airburst_launcher",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 10
+        },
+        "2": {
+          "Item": "mod_weapon.medium.laser_lance",
+          "Count": 1,
+          "OverrideDefaultDropChance": 0,
+          "DropChance": 0
+        }
+      }
+    }
+  }
+}
