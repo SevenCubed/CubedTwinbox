@@ -161,6 +161,11 @@ namespace CubedTwinbox
                     {
                         string randomString = _walkerTemplates[_rng.Next(_walkerTemplates.Length)];
                         var randomTemplate = GameQuery.FindByName("EntityTemplate", randomString).As<EntityTemplate>();
+                        
+                        if(randomTemplate == null) {
+                            _log.Warning("Could not resolve the custom template, continuing the replacement loop.");
+                            continue;
+                        }
 
                         ArmyEntry newEntry = new ArmyEntry(entry.Pointer);
                         newEntry.EntityTemplate = randomTemplate;
